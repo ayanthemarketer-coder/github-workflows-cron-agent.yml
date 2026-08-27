@@ -1,0 +1,3 @@
+import { notFound } from "next/navigation";
+export const metadata={robots:{index:false,follow:false}};
+export default async function ProspectPage({params}:{params:Promise<{slug:string}>}){const {slug}=await params;if(!/^[a-z0-9-]{3,80}$/.test(slug))notFound();return <main className="main"><div className="eyebrow">Private acquisition brief</div><h1 className="headline">A focused growth concept for {slug.replaceAll("-"," ")}</h1><p className="sub">This private page is awaiting verified research and operator publication. No claims or recommendations are shown until they are backed by saved evidence.</p><a className="button" href="https://cal.com/ayan-advs/45min?overlayCalendar=true">Book a 45-minute call</a></main>}
